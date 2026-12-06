@@ -1,0 +1,10 @@
+[project]
+name = 'promptdiff'
+version = '0.1.0'
+description = 'Compare prompt revisions and flag removed constraints.'
+requires-python = '>=3.10'
+authors = [{ name = 'ladavladaa' }]
+dependencies = []
+
+[project.scripts]
+promptdiff = 'promptdiff.cli:main'
